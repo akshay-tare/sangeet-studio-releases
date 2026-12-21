@@ -1,0 +1,226 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sangeet Master Studio v0.1 — Desktop & Web Downloads</title>
+  <meta name="description" content="Download Sangeet Master Studio v0.1 for Windows, macOS, and Linux — or launch the free online & offline PWA. 120 voices, 16 tabla taals, tanpura drones, raga Scale Lock, and USB MIDI." />
+  <link rel="icon" href="https://sangeet.passifle.com/icon-512.png" />
+  <style>
+    :root {
+      --bg: #0c0a09;
+      --surface: #1b0d07;
+      --card: rgba(37, 13, 6, 0.72);
+      --border: rgba(245, 158, 11, 0.28);
+      --accent: #f59e0b;
+      --accent-soft: #fde68a;
+      --text: #f5f5f4;
+      --muted: #a8a29e;
+      --green: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(900px 420px at 50% -10%, rgba(245, 158, 11, 0.18), transparent 65%),
+        radial-gradient(600px 320px at 85% 25%, rgba(180, 83, 9, 0.14), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    a { color: var(--accent-soft); text-decoration: none; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 48px 20px 64px; }
+    .hero { text-align: center; padding: 28px 0 42px; }
+    .logo {
+      width: 92px; height: 92px; border-radius: 22px;
+      border: 2px solid rgba(252, 211, 77, 0.55);
+      box-shadow: 0 20px 48px -12px rgba(245, 158, 11, 0.35);
+      margin-bottom: 18px;
+    }
+    .pill {
+      display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.6px;
+      color: var(--accent-soft); background: rgba(245, 158, 11, 0.12);
+      border: 1px solid var(--border); padding: 4px 12px; border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 52px); font-weight: 900; letter-spacing: -0.8px;
+      background: linear-gradient(to bottom, #fef3c7, #f59e0b);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      margin-bottom: 14px;
+    }
+    .lead { max-width: 660px; margin: 0 auto 28px; color: #d6d3d1; font-size: 17px; }
+    .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 24px; border-radius: 10px; font-weight: 800; font-size: 14px;
+      transition: transform 140ms ease, filter 140ms ease;
+    }
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
+    .btn-primary {
+      background: linear-gradient(to bottom, #fbbf24, #d97706);
+      color: #1c1917; border: 1px solid #fde68a;
+      box-shadow: 0 12px 28px -10px rgba(245, 158, 11, 0.5);
+    }
+    .btn-secondary {
+      background: rgba(28, 25, 23, 0.85); color: var(--accent-soft);
+      border: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 13px; text-transform: uppercase; letter-spacing: 1.8px;
+      color: var(--accent); font-weight: 800; margin: 40px 0 14px; text-align: center;
+    }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 20px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.85);
+    }
+    .dl-card h3 { font-size: 17px; margin-bottom: 4px; color: #fef3c7; }
+    .dl-card p { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .dl-link {
+      display: block; text-align: center; font-size: 13px; font-weight: 700;
+      padding: 9px 12px; border-radius: 8px;
+      background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.35);
+      color: var(--accent-soft);
+    }
+    .dl-link:hover { background: rgba(245, 158, 11, 0.25); }
+    .feat h3 { font-size: 15px; color: var(--accent-soft); margin-bottom: 6px; }
+    .feat p { font-size: 13.5px; color: #d6d3d1; }
+    details {
+      background: rgba(28, 25, 23, 0.72); border: 1px solid #44403c;
+      border-radius: 10px; padding: 14px 16px; margin-bottom: 10px;
+    }
+    summary { cursor: pointer; font-weight: 700; font-size: 14px; color: #fef3c7; }
+    details p, details pre { font-size: 13px; color: #d6d3d1; margin-top: 8px; }
+    details pre {
+      background: #0c0a09; border: 1px solid #292524; padding: 10px 12px;
+      border-radius: 6px; overflow-x: auto; color: #fde68a;
+    }
+    .banner {
+      margin-top: 32px; text-align: center; padding: 26px 22px;
+      border-radius: 16px; border: 1px solid rgba(16, 185, 129, 0.35);
+      background: linear-gradient(135deg, rgba(6, 78, 59, 0.35), rgba(12, 10, 9, 0.85));
+    }
+    .banner h2 { font-size: 20px; color: #6ee7b7; margin-bottom: 6px; }
+    .banner p { font-size: 14px; color: #d6d3d1; max-width: 620px; margin: 0 auto; }
+    footer {
+      margin-top: 48px; padding-top: 20px; border-top: 1px solid #292524;
+      text-align: center; font-size: 12.5px; color: var(--muted);
+    }
+    footer a { color: #d6d3d1; margin: 0 8px; }
+    footer a:hover { color: var(--accent-soft); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <img class="logo" src="https://sangeet.passifle.com/icon-512.png" alt="Sangeet Master Studio" />
+      <br />
+      <span class="pill">v0.1.0 · Built with Tauri v2 (Rust) · 100% Offline</span>
+      <h1>Sangeet Master Studio</h1>
+      <p class="lead">
+        Free online &amp; offline Indian music studio with 120 instrument voices, 16 tabla taals,
+        4 tunable tanpura drones, 28 practice combos, raga Scale Lock, zero-echo mic recording, and USB MIDI.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/akshay-tare/sangeet-studio-releases/releases/tag/v0.1.0">
+          ⬇ Download v0.1 Desktop
+        </a>
+        <a class="btn btn-secondary" href="https://sangeet.passifle.com/">
+          🌐 Launch Web App (PWA)
+        </a>
+      </div>
+    </header>
+
+    <div class="section-title">Choose Your Platform</div>
+    <section class="grid-4">
+      <div class="card dl-card">
+        <h3>🪟 Windows</h3>
+        <p>x64 · EXE Setup (~5.25 MB) &amp; MSI Installer (~6.29 MB)</p>
+        <a class="dl-link" href="https://github.com/akshay-tare/sangeet-studio-releases/releases/tag/v0.1.0">Download for Windows</a>
+      </div>
+      <div class="card dl-card">
+        <h3>🍎 macOS</h3>
+        <p>Apple Silicon (aarch64) &amp; Intel (x86_64) DMG</p>
+        <a class="dl-link" href="https://github.com/akshay-tare/sangeet-studio-releases/releases/tag/v0.1.0">Download for macOS</a>
+      </div>
+      <div class="card dl-card">
+        <h3>🐧 Linux</h3>
+        <p>x86_64 · Portable AppImage &amp; DEB Package</p>
+        <a class="dl-link" href="https://github.com/akshay-tare/sangeet-studio-releases/releases/tag/v0.1.0">Download for Linux</a>
+      </div>
+      <div class="card dl-card">
+        <h3>🌐 Web PWA</h3>
+        <p>Works offline on desktop &amp; mobile browsers</p>
+        <a class="dl-link" href="https://sangeet.passifle.com/">Open Studio</a>
+      </div>
+    </section>
+
+    <div class="section-title">Highlights</div>
+    <section class="grid-3">
+      <div class="card feat">
+        <h3>🎹 120 Instrument Voices</h3>
+        <p>Banaras Ghat Reed harmonium, Bansuri, Sitar, Santoor, Sarangi, Shehnai, Keys &amp; dual layering.</p>
+      </div>
+      <div class="card feat">
+        <h3>🎼 Raga Scale Lock &amp; Swaras</h3>
+        <p>25–88 dynamic keys with Hindi &amp; English swaras and color-coded Komal/Shuddha notes.</p>
+      </div>
+      <div class="card feat">
+        <h3>🥁 16 Tabla Taals &amp; Drones</h3>
+        <p>Live beat grid, BPM slider, click metronome, and tunable Sa, Ma, Pa, Sa tanpura drones.</p>
+      </div>
+      <div class="card feat">
+        <h3>🎯 28 Practice Combos</h3>
+        <p>One-click riyaz, bhajan, ghazal, qawwali, and classical setups with auto-save.</p>
+      </div>
+      <div class="card feat">
+        <h3>🎙️ Zero-Echo Mic Recording</h3>
+        <p>Cleanly mix vocals with studio audio, preview inline, and download as .webm.</p>
+      </div>
+      <div class="card feat">
+        <h3>🔌 USB MIDI Support</h3>
+        <p>Plug-and-play keyboards with sustain pedal (CC64), pitch bend &amp; CC controls.</p>
+      </div>
+    </section>
+
+    <div class="section-title">First-Launch Notes</div>
+    <details>
+      <summary>🪟 Windows SmartScreen warning</summary>
+      <p>Because this free indie release is not yet code-signed, click <strong>More info → Run anyway</strong> to install safely.</p>
+    </details>
+    <details>
+      <summary>🍎 macOS Gatekeeper warning</summary>
+      <p>Right-click <strong>Sangeet Master Studio</strong> in Applications → click <strong>Open</strong> → confirm <strong>Open</strong>.</p>
+    </details>
+    <details>
+      <summary>🐧 Linux AppImage</summary>
+      <pre>chmod +x Sangeet*.AppImage
+./Sangeet*.AppImage</pre>
+    </details>
+
+    <section class="banner">
+      <h2>💚 Free for Personal &amp; Commercial Use</h2>
+      <p>
+        Use Sangeet Master Studio freely for riyaz, teaching, live concerts, YouTube, podcasts, and commercial releases —
+        no royalties, no subscriptions, and no account required.
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        <a href="https://sangeet.passifle.com/">Web App</a> ·
+        <a href="https://sangeet.passifle.com/privacy/">Privacy</a> ·
+        <a href="https://sangeet.passifle.com/terms/">Terms</a> ·
+        <a href="https://www.linkedin.com/in/akshaytare/">LinkedIn</a> ·
+        <a href="https://u.payu.in/or66HbFnvEWf">Support</a>
+      </p>
+      <p style="margin-top: 8px;">Made with ❤️ by Akshay Tare · Sangeet Master Studio v0.1</p>
+    </footer>
+  </div>
+</body>
+</html>
