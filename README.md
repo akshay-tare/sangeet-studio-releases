@@ -25,7 +25,7 @@ Play **120 instrument voices**, **16 tabla taals**, **4 tunable tanpura drones**
 
 ## 📥 Download v0.1 (Desktop)
 
-Built with **Tauri v2 (Rust)** — tiny footprint (~5–6 MB), ultra-low memory usage, and **100% offline** after install.
+Tiny footprint (~5–6 MB), ultra-low memory usage, and **100% offline** after install.
 
 | Platform | Recommended | Alternative | Architecture |
 | :--- | :---: | :---: | :--- |
