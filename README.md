@@ -105,7 +105,7 @@ Sangeet Master Studio is **completely free** for daily riyaz, classroom teaching
 
 <br/>
 
-**[Try Live Studio](https://sangeet.passifle.com/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/akshaytare/)** · **[Support via PayU](https://u.payu.in/or66HbFnvEWf)**
+**[Try Live Studio](https://sangeet.passifle.com/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/akshaytare/)** · **[Buy Me a Coffee](https://buymeacoffee.com/akshaytare)**
 
 <br/>
 
