@@ -17,7 +17,7 @@ Play **120 instrument voices**, **16 tabla taals**, **4 tunable tanpura drones**
 
 <br/>
 
-[**🌐 Open Web App**](https://sangeet.passifle.com/) · [**📥 Download v0.1**](https://github.com/akshay-tare/sangeet-studio-releases/releases/tag/v0.1.0) · [**🔒 Privacy**](https://sangeet.passifle.com/privacy/) · [**📄 Terms**](https://sangeet.passifle.com/terms/)
+[**🌐 Open Web App**](https://sangeet.passifle.com/) · [**🚀 Landing Page**](https://akshay-tare.github.io/sangeet-studio-releases/) · [**📥 Download v0.1**](https://github.com/akshay-tare/sangeet-studio-releases/releases/tag/v0.1.0) · [**🔒 Privacy**](https://sangeet.passifle.com/privacy/) · [**📄 Terms**](https://sangeet.passifle.com/terms/)
 
 </div>
 
